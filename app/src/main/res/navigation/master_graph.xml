@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Навигация мастера. -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/master_graph"
+    app:startDestination="@id/masterTodayFragment">
+
+    <fragment
+        android:id="@+id/masterTodayFragment"
+        android:name="kz.kezek.booking.ui.master.today.MasterTodayFragment"
+        android:label="@string/title_today" />
+
+    <fragment
+        android:id="@+id/masterScheduleFragment"
+        android:name="kz.kezek.booking.ui.master.schedule.MasterScheduleFragment"
+        android:label="@string/title_schedule" />
+
+    <fragment
+        android:id="@+id/servicesFragment"
+        android:name="kz.kezek.booking.ui.master.services.ServicesFragment"
+        android:label="@string/title_services" />
+
+    <fragment
+        android:id="@+id/serviceEditFragment"
+        android:name="kz.kezek.booking.ui.master.services.ServiceEditFragment"
+        android:label="@string/title_new_service">
+        <argument
+            android:name="serviceId"
+            android:defaultValue="@null"
+            app:argType="string"
+            app:nullable="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/masterSetupFragment"
+        android:name="kz.kezek.booking.ui.master.setup.MasterSetupFragment"
+        android:label="@string/title_master_setup">
+        <argument
+            android:name="initial"
+            android:defaultValue="false"
+            app:argType="boolean" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/workingHoursFragment"
+        android:name="kz.kezek.booking.ui.master.hours.WorkingHoursFragment"
+        android:label="@string/title_working_hours" />
+
+    <fragment
+        android:id="@+id/masterStatsFragment"
+        android:name="kz.kezek.booking.ui.master.stats.MasterStatsFragment"
+        android:label="@string/title_stats" />
+
+    <fragment
+        android:id="@+id/bookingDetailsFragment"
+        android:name="kz.kezek.booking.ui.common.bookingdetails.BookingDetailsFragment"
+        android:label="@string/title_booking_details">
+        <argument
+            android:name="bookingId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="kz.kezek.booking.ui.common.profile.ProfileFragment"
+        android:label="@string/title_profile" />
+
+    <fragment
+        android:id="@+id/editProfileFragment"
+        android:name="kz.kezek.booking.ui.common.profile.EditProfileFragment"
+        android:label="@string/title_edit_profile" />
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="kz.kezek.booking.ui.common.about.AboutFragment"
+        android:label="@string/title_about" />
+
+</navigation>

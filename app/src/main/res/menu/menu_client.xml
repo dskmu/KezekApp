@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- id пунктов совпадают с id экранов в client_graph: так работает setupWithNavController -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/catalogFragment"
+        android:icon="@drawable/ic_home"
+        android:title="@string/nav_catalog" />
+    <item
+        android:id="@+id/myBookingsFragment"
+        android:icon="@drawable/ic_event"
+        android:title="@string/nav_my_bookings" />
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_person"
+        android:title="@string/nav_profile" />
+</menu>

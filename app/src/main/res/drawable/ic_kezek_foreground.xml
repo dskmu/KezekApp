@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Передний слой адаптивной иконки: стилизованная буква «K» (белая) с янтарным акцентом. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,32 L46,32 Q48,32 48,34 L48,74 Q48,76 46,76 L37,76 Q35,76 35,74 L35,34 Q35,32 37,32 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,49 L64,33 Q65,32 67,32 L77,32 L52,58 L48,58 Z" />
+    <path
+        android:fillColor="@color/kz_icon_accent"
+        android:pathData="M54,52 L77,76 L67,76 Q65,76 64,75 L49,60 Z" />
+    <path
+        android:fillColor="@color/kz_icon_accent"
+        android:pathData="M76,40 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>

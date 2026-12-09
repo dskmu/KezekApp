@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Единая дизайн-система приложения на основе Material 3 -->
+    <style name="Theme.Kezek" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/kz_primary</item>
+        <item name="colorOnPrimary">@color/kz_on_primary</item>
+        <item name="colorPrimaryContainer">@color/kz_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/kz_on_primary_container</item>
+
+        <item name="colorSecondary">@color/kz_primary</item>
+        <item name="colorOnSecondary">@color/kz_on_primary</item>
+        <item name="colorSecondaryContainer">@color/kz_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/kz_on_primary_container</item>
+
+        <item name="colorTertiary">@color/kz_accent</item>
+        <item name="colorOnTertiary">@color/kz_on_accent</item>
+        <item name="colorTertiaryContainer">@color/kz_accent_container</item>
+        <item name="colorOnTertiaryContainer">@color/kz_on_accent_container</item>
+
+        <item name="colorError">@color/kz_error</item>
+
+        <item name="android:colorBackground">@color/kz_background</item>
+        <item name="colorOnBackground">@color/kz_on_surface</item>
+        <item name="colorSurface">@color/kz_surface</item>
+        <item name="colorOnSurface">@color/kz_on_surface</item>
+        <item name="colorSurfaceVariant">@color/kz_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/kz_on_surface_variant</item>
+        <item name="colorOutline">@color/kz_outline</item>
+        <item name="colorOutlineVariant">@color/kz_outline_variant</item>
+
+        <item name="colorSurfaceContainerLowest">@color/kz_surface_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/kz_surface_low</item>
+        <item name="colorSurfaceContainer">@color/kz_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/kz_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/kz_surface_highest</item>
+
+        <item name="materialCardViewStyle">@style/Widget.Kezek.Card</item>
+        <item name="materialButtonStyle">@style/Widget.Kezek.Button</item>
+        <item name="toolbarStyle">@style/Widget.Kezek.Toolbar</item>
+    </style>
+
+    <!-- Тема системной заставки (Splash Screen API) -->
+    <style name="Theme.Kezek.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/kz_icon_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_kezek_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Kezek</item>
+    </style>
+
+    <style name="Widget.Kezek.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardBackgroundColor">@color/kz_surface</item>
+        <item name="strokeColor">@color/kz_outline_variant</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <style name="Widget.Kezek.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">52dp</item>
+    </style>
+
+    <style name="Widget.Kezek.Toolbar" parent="Widget.Material3.Toolbar.Surface">
+        <item name="titleTextAppearance">@style/TextAppearance.Kezek.ToolbarTitle</item>
+    </style>
+
+    <style name="TextAppearance.Kezek.ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.Kezek.SectionTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Скругление полей ввода -->
+    <style name="Widget.Kezek.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+    </style>
+
+    <style name="Widget.Kezek.TextInput.Dropdown" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+    </style>
+
+    <style name="Widget.Kezek.StatusChip" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_status</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelMedium</item>
+    </style>
+
+</resources>

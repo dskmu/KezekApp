@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Навигация клиента. Переходы выполняются по id экрана с Bundle аргументов. -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/client_graph"
+    app:startDestination="@id/catalogFragment">
+
+    <fragment
+        android:id="@+id/catalogFragment"
+        android:name="kz.kezek.booking.ui.client.catalog.CatalogFragment"
+        android:label="@string/title_catalog" />
+
+    <fragment
+        android:id="@+id/masterDetailsFragment"
+        android:name="kz.kezek.booking.ui.client.masterdetails.MasterDetailsFragment"
+        android:label="@string/title_master">
+        <argument
+            android:name="masterId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/bookingFragment"
+        android:name="kz.kezek.booking.ui.client.booking.BookingFragment"
+        android:label="@string/title_booking">
+        <argument
+            android:name="masterId"
+            app:argType="string" />
+        <argument
+            android:name="serviceId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/myBookingsFragment"
+        android:name="kz.kezek.booking.ui.client.mybookings.MyBookingsFragment"
+        android:label="@string/title_my_bookings" />
+
+    <fragment
+        android:id="@+id/bookingDetailsFragment"
+        android:name="kz.kezek.booking.ui.common.bookingdetails.BookingDetailsFragment"
+        android:label="@string/title_booking_details">
+        <argument
+            android:name="bookingId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="kz.kezek.booking.ui.common.profile.ProfileFragment"
+        android:label="@string/title_profile" />
+
+    <fragment
+        android:id="@+id/editProfileFragment"
+        android:name="kz.kezek.booking.ui.common.profile.EditProfileFragment"
+        android:label="@string/title_edit_profile" />
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="kz.kezek.booking.ui.common.about.AboutFragment"
+        android:label="@string/title_about" />
+
+</navigation>

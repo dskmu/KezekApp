@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kezek</string>
+    <string name="app_tagline">Онлайн-запись к мастерам без звонков и переписок</string>
+
+    <!-- Заголовки экранов -->
+    <string name="title_login">Вход</string>
+    <string name="title_register">Регистрация</string>
+    <string name="title_catalog">Мастера</string>
+    <string name="title_master">Мастер</string>
+    <string name="title_booking">Запись</string>
+    <string name="title_my_bookings">Мои записи</string>
+    <string name="title_booking_details">Детали записи</string>
+    <string name="title_profile">Профиль</string>
+    <string name="title_edit_profile">Личные данные</string>
+    <string name="title_about">О приложении</string>
+    <string name="title_today">Сегодня</string>
+    <string name="title_schedule">Расписание</string>
+    <string name="title_services">Мои услуги</string>
+    <string name="title_new_service">Новая услуга</string>
+    <string name="title_edit_service">Редактирование услуги</string>
+    <string name="title_master_setup">Профиль мастера</string>
+    <string name="title_working_hours">Рабочий график</string>
+    <string name="title_stats">Статистика</string>
+
+    <!-- Нижнее меню -->
+    <string name="nav_catalog">Мастера</string>
+    <string name="nav_my_bookings">Мои записи</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="nav_today">Сегодня</string>
+    <string name="nav_schedule">Расписание</string>
+    <string name="nav_services">Услуги</string>
+
+    <!-- Действия -->
+    <string name="action_login">Войти</string>
+    <string name="action_register">Зарегистрироваться</string>
+    <string name="action_create_account">Создать аккаунт</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_send">Отправить</string>
+    <string name="action_retry">Повторить</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_confirm">Подтвердить</string>
+    <string name="action_call">Позвонить</string>
+    <string name="action_book">Записаться</string>
+    <string name="action_book_now">Записаться</string>
+    <string name="action_to_my_bookings">К моим записям</string>
+    <string name="action_back">Назад</string>
+    <string name="action_cancel_booking">Отменить запись</string>
+    <string name="action_confirm_booking">Подтвердить запись</string>
+    <string name="action_complete">Визит состоялся</string>
+    <string name="action_no_show">Клиент не пришёл</string>
+    <string name="action_leave_review">Оставить отзыв</string>
+    <string name="action_add">Добавить</string>
+    <string name="action_add_service">Услуга</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_delete_service">Удалить услугу</string>
+    <string name="action_add_day_off">Добавить выходной</string>
+    <string name="action_logout">Выйти из аккаунта</string>
+
+    <!-- Вход и регистрация -->
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_name">Имя и фамилия</string>
+    <string name="hint_phone">Телефон</string>
+    <string name="password_helper">Не менее 6 символов</string>
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="no_account">Нет аккаунта?</string>
+    <string name="have_account">Уже есть аккаунт? Войти</string>
+    <string name="register_title">Создайте аккаунт</string>
+    <string name="register_subtitle">Выберите, как вы будете пользоваться Kezek</string>
+    <string name="label_role">Я —</string>
+    <string name="role_client">Клиент</string>
+    <string name="role_master">Мастер</string>
+    <string name="role_client_hint">Ищите мастеров, выбирайте свободное время и записывайтесь онлайн.</string>
+    <string name="role_master_hint">Добавьте услуги и рабочий график — клиенты будут записываться сами, а вы увидите записи в реальном времени.</string>
+    <string name="reset_password_title">Восстановление пароля</string>
+    <string name="reset_password_message">Мы отправим ссылку для сброса пароля на указанный email.</string>
+
+    <!-- Каталог -->
+    <string name="hint_search">Поиск по имени или адресу</string>
+    <string name="category_all">Все</string>
+    <string name="catalog_empty">Пока нет мастеров</string>
+    <string name="catalog_empty_hint">Загляните позже — мастера скоро появятся</string>
+    <string name="catalog_not_found">Ничего не найдено</string>
+    <string name="catalog_not_found_hint">Измените запрос или выберите другую категорию</string>
+    <string name="rating_new">Новый</string>
+    <string name="rating_format">%1$s · отзывы: %2$d</string>
+
+    <!-- Карточка мастера -->
+    <string name="section_services">Услуги</string>
+    <string name="section_hours">Режим работы</string>
+    <string name="section_reviews">Отзывы</string>
+    <string name="master_no_services">Мастер ещё не добавил услуги</string>
+    <string name="no_reviews">Отзывов пока нет</string>
+    <string name="day_off">выходной</string>
+    <string name="service_hidden">Скрыта от клиентов</string>
+
+    <!-- Запись -->
+    <string name="section_date">Дата</string>
+    <string name="section_time">Свободное время</string>
+    <string name="booking_master_format">Мастер: %1$s</string>
+    <string name="booking_choose_time">Выберите дату и время</string>
+    <string name="booking_no_slots">Нет свободного времени</string>
+    <string name="booking_no_slots_hint">Выберите другой день</string>
+    <string name="booking_confirm_title">Подтвердите запись</string>
+    <string name="booking_confirm_message">Услуга: %1$s\nМастер: %2$s\nДата: %3$s\nВремя: %4$s\nСтоимость: %5$s\nАдрес: %6$s</string>
+    <string name="booking_success_title">Вы записаны!</string>
+    <string name="booking_success_message">%1$s в %2$s. Мастер подтвердит запись, а за час до визита мы пришлём напоминание.</string>
+
+    <!-- Мои записи -->
+    <string name="tab_upcoming">Предстоящие</string>
+    <string name="tab_history">История</string>
+    <string name="my_bookings_empty">Нет предстоящих записей</string>
+    <string name="my_bookings_empty_hint">Найдите мастера во вкладке «Мастера» и запишитесь</string>
+    <string name="history_empty">История пока пуста</string>
+
+    <!-- Детали записи -->
+    <string name="label_price">Стоимость</string>
+    <string name="label_client">Клиент</string>
+    <string name="label_master">Мастер</string>
+    <string name="address_phone_format">%1$s\n%2$s</string>
+    <string name="cancelled_by_master">Запись отменена мастером</string>
+    <string name="cancelled_by_client">Запись отменена клиентом</string>
+    <string name="cancel_reason_format">%1$s. Причина: %2$s</string>
+    <string name="hint_cancel_too_late">Отменить запись в приложении можно не позднее чем за %1$d часа до начала. Свяжитесь с мастером по телефону.</string>
+    <string name="hint_wait_confirmation">Ожидаем подтверждения мастера. Статус обновится автоматически.</string>
+    <string name="hint_finish_after_start">Отметить визит можно после его начала.</string>
+    <string name="hint_already_reviewed">Вы уже оставили отзыв. Спасибо!</string>
+    <string name="hint_cancel_reason">Причина (необязательно)</string>
+    <string name="cancel_booking_title">Отменить запись?</string>
+    <string name="cancel_booking_message">Время освободится, и на него смогут записаться другие клиенты.</string>
+    <string name="review_title">Как прошёл визит?</string>
+    <string name="hint_review">Комментарий (необязательно)</string>
+
+    <!-- Мастер: профиль -->
+    <string name="setup_intro">Заполните профиль, чтобы клиенты нашли вас в каталоге. После этого добавьте услуги.</string>
+    <string name="setup_name_format">%1$s · %2$s</string>
+    <string name="hint_category">Категория</string>
+    <string name="hint_address">Адрес</string>
+    <string name="placeholder_address">г. Алматы, ул. Сатпаева, 22</string>
+    <string name="hint_description">О себе и о работе</string>
+    <string name="label_slot_step">Шаг записи</string>
+    <string name="slot_step_hint">С каким интервалом клиенты могут выбирать время начала</string>
+    <string name="step_15">15 минут</string>
+    <string name="step_30">30 минут</string>
+    <string name="error_choose_category">Выберите категорию</string>
+    <string name="setup_saved_initial">Профиль сохранён. Теперь добавьте услуги</string>
+    <string name="saved">Сохранено</string>
+
+    <!-- Мастер: сегодня и расписание -->
+    <string name="today_bookings_label">записей сегодня</string>
+    <string name="today_revenue_label">ожидаемая выручка</string>
+    <string name="section_today_bookings">Записи на сегодня</string>
+    <string name="today_empty">Сегодня записей нет</string>
+    <string name="today_empty_hint">Новые записи клиентов появятся здесь автоматически</string>
+    <string name="no_services_banner">Добавьте услуги — без них клиенты не смогут записаться</string>
+    <string name="schedule_empty">На этот день записей нет</string>
+
+    <!-- Мастер: услуги -->
+    <string name="services_empty">Услуг пока нет</string>
+    <string name="services_empty_hint">Нажмите «Услуга», чтобы добавить первую</string>
+    <string name="hint_service_title">Название услуги</string>
+    <string name="placeholder_service">Например: Мужская стрижка</string>
+    <string name="hint_duration">Длительность</string>
+    <string name="hint_price">Цена</string>
+    <string name="service_active">Доступна для записи</string>
+    <string name="delete_service_title">Удалить услугу?</string>
+    <string name="delete_service_message">Существующие записи сохранятся, но новых на эту услугу не будет.</string>
+
+    <!-- Мастер: график -->
+    <string name="section_week">Рабочие дни</string>
+    <string name="week_hint">Нажмите на время, чтобы изменить его</string>
+    <string name="section_days_off">Выходные даты</string>
+    <string name="no_days_off">Нет запланированных выходных</string>
+    <string name="pick_start_time">Начало рабочего дня</string>
+    <string name="pick_end_time">Конец рабочего дня</string>
+    <string name="pick_day_off">Выберите выходной день</string>
+
+    <!-- Мастер: статистика -->
+    <string name="period_week">7 дней</string>
+    <string name="period_month">30 дней</string>
+    <string name="stat_revenue">выручка</string>
+    <string name="stat_completed">выполнено визитов</string>
+    <string name="stat_no_show">неявки</string>
+    <string name="stat_average">средний чек</string>
+    <string name="stat_upcoming">ожидается по записям</string>
+    <string name="stat_cancelled">отмены</string>
+    <string name="percent_format">%1$d%% (%2$d)</string>
+    <string name="chart_title">Выручка по дням недели</string>
+    <string name="chart_subtitle">По выполненным визитам за выбранный период</string>
+    <string name="chart_empty">За период пока нет выполненных визитов</string>
+
+    <!-- Профиль -->
+    <string name="menu_edit_profile">Личные данные</string>
+    <string name="menu_master_profile">Профиль мастера</string>
+    <string name="menu_working_hours">Рабочий график</string>
+    <string name="menu_stats">Статистика</string>
+    <string name="menu_reminders">Напоминания о записях</string>
+    <string name="menu_about">О приложении</string>
+    <string name="logout_title">Выйти из аккаунта?</string>
+    <string name="logout_message">Чтобы снова пользоваться приложением, нужно будет войти.</string>
+    <string name="email_readonly_format">Email: %1$s (изменить нельзя)</string>
+
+    <!-- О приложении -->
+    <string name="about_version_format">Версия %1$s</string>
+    <string name="about_description">Kezek — сервис онлайн-записи к мастерам и в небольшие сервисы. Мастер ведёт услуги и рабочий график, а клиент видит только реально свободное время и записывается в пару нажатий.</string>
+    <string name="about_author_label">Разработчик</string>
+    <string name="about_author">Белен Ерасыл Талапұлы</string>
+    <string name="about_university_label">Учебное заведение</string>
+    <string name="about_university">Satbayev University</string>
+    <string name="about_course_label">Дисциплина</string>
+    <string name="about_course">Разработка мобильных приложений</string>
+    <string name="about_tech_label">Технологии</string>
+    <string name="about_tech">Kotlin · Android SDK · Firebase</string>
+    <string name="about_copyright">© 2026 Kezek</string>
+
+    <!-- Состояния -->
+    <string name="state_error_title">Что-то пошло не так</string>
+
+    <!-- Уведомления -->
+    <string name="notification_channel_name">Напоминания о записях</string>
+    <string name="notification_channel_description">Уведомление за час до визита</string>
+</resources>

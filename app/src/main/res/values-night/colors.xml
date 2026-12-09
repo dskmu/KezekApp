@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Палитра Kezek (тёмная тема). Имена совпадают со светлой: система сама выбирает файл. -->
+<resources>
+    <color name="kz_primary">#73D7CE</color>
+    <color name="kz_on_primary">#003734</color>
+    <color name="kz_primary_container">#00504C</color>
+    <color name="kz_on_primary_container">#C4EEE9</color>
+
+    <color name="kz_accent">#FFB868</color>
+    <color name="kz_on_accent">#482A00</color>
+    <color name="kz_accent_container">#6A3F00</color>
+    <color name="kz_on_accent_container">#FFE2BF</color>
+
+    <color name="kz_background">#0E1514</color>
+    <color name="kz_surface">#172120</color>
+    <color name="kz_on_surface">#DDE4E2</color>
+    <color name="kz_surface_variant">#263231</color>
+    <color name="kz_on_surface_variant">#B9C6C3</color>
+    <color name="kz_outline">#849290</color>
+    <color name="kz_outline_variant">#2F3B3A</color>
+    <color name="kz_error">#FFB4AB</color>
+
+    <color name="kz_surface_lowest">#0A100F</color>
+    <color name="kz_surface_low">#151E1D</color>
+    <color name="kz_surface_container">#1B2524</color>
+    <color name="kz_surface_high">#252F2E</color>
+    <color name="kz_surface_highest">#303A39</color>
+
+    <color name="kz_status_pending">#FFB868</color>
+    <color name="kz_status_confirmed">#73D7CE</color>
+    <color name="kz_status_completed">#81C784</color>
+    <color name="kz_status_no_show">#EF9A9A</color>
+    <color name="kz_status_cancelled">#9AA5A3</color>
+</resources>
