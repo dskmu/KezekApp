@@ -1,0 +1,60 @@
+rules_version = '2';
+
+// Правила безопасности Firestore для Kezek.
+// Скопируйте этот текст в Firebase Console → Firestore Database → Rules → Publish.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isUser(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    // Аккаунты: читать и менять может только сам пользователь.
+    match /users/{uid} {
+      allow read, create, update: if isUser(uid);
+    }
+
+    // Публичные профили мастеров: читают все вошедшие пользователи.
+    // Менять может сам мастер; клиент — только поля рейтинга (при отзыве).
+    match /masters/{uid} {
+      allow read: if signedIn();
+      allow create, delete: if isUser(uid);
+      allow update: if isUser(uid)
+        || (signedIn()
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['ratingSum', 'ratingCount']));
+
+      match /services/{serviceId} {
+        allow read: if signedIn();
+        allow write: if isUser(uid);
+      }
+    }
+
+    // Записи: видят только клиент и мастер этой записи.
+    match /bookings/{bookingId} {
+      allow read: if signedIn()
+        && (resource.data.clientId == request.auth.uid || resource.data.masterId == request.auth.uid);
+      allow create: if signedIn()
+        && request.resource.data.clientId == request.auth.uid
+        && request.resource.data.status == 'PENDING';
+      allow update: if signedIn()
+        && (resource.data.clientId == request.auth.uid || resource.data.masterId == request.auth.uid)
+        && request.resource.data.clientId == resource.data.clientId
+        && request.resource.data.masterId == resource.data.masterId;
+    }
+
+    // Занятость дня: только интервалы времени, без личных данных.
+    match /daySchedules/{dayId} {
+      allow read, write: if signedIn();
+    }
+
+    // Отзывы: читают все, пишет только автор.
+    match /reviews/{reviewId} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.resource.data.clientId == request.auth.uid;
+    }
+  }
+}
