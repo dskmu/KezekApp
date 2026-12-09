@@ -7,15 +7,7 @@
 > Курсовой проект по дисциплине «Разработка мобильных приложений», Satbayev University, 2026.
 > Разработчик: **Белен Ерасыл Талапұлы**
 
-## Скриншоты
 
-| Вход | Каталог мастеров | Карточка мастера |
-|:---:|:---:|:---:|
-| ![Вход](docs/screenshots/01_login.png) | ![Каталог](docs/screenshots/02_catalog.png) | ![Мастер](docs/screenshots/03_master.png) |
-
-| Выбор времени | Мои записи | Кабинет мастера |
-|:---:|:---:|:---:|
-| ![Запись](docs/screenshots/04_booking.png) | ![Мои записи](docs/screenshots/05_my_bookings.png) | ![Сегодня](docs/screenshots/06_master_today.png) |
 
 ## Возможности
 
