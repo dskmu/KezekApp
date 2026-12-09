@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "450154510593",
+    "project_id": "kezek-de9d4",
+    "storage_bucket": "kezek-de9d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450154510593:android:3630473c37b8f866c68300",
+        "android_client_info": {
+          "package_name": "kz.kezek.booking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiJOui9bF13qRIW9HhSsmoxPjt3vpmuRU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
